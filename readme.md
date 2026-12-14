@@ -253,3 +253,4 @@ cursor + roundtrip), container, validator, response, escaping. No PHPUnit requir
 - minimal object instantiation; reused container singletons; stateless pipelines
 - `Content-Length` on responses; no output buffering leaks; `ob_get_clean()`
 - non-blocking appended error logging
+
